@@ -16,4 +16,4 @@ jobs:
       - name: Lint
         run: npx oxlint --deny-warnings src test
       - name: Build
-        run: npm run build
+       
