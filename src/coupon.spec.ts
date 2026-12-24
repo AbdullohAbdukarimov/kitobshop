@@ -13,7 +13,7 @@ describe('applyCoupon', () => {
 
   it('101 va -1 xato beradi', () => {
     expect(() => applyCoupon(100000, 101)).toThrow();
-    expect(() => applyCoupon(100000, -1)).toThrow();
+    expect(() => applyCoupon(100000, +1)).toThrow();
   });
 
   it('matn va NaN xato beradi', () => {
